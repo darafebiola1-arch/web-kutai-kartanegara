@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wisata Kutai Kartanegara</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Playfair+Display&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #DCE5C1;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #6F7F5F;
+  padding: 12px;
+  position: relative;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.menu a {
+  color: #F5F5DC;
+  margin: 5px;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+.menu a:hover {
+  background: #556B4F;
+}
+
+.menu a.active {
+  background: #DCE5C1;
+  color: #2F3E2C;
+}
+
+.hamburger {
+  position: absolute;
+  left: 15px;
+  font-size: 26px;
+  color: #F5F5DC;
+  cursor: pointer;
+  display: none;
+}
+
+.section {
+  padding: 30px;
+}
+
+.wisata-box {
+  margin-bottom: 40px;
+}
+
+.wisata-box img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.wisata-text {
+  margin-top: 10px;
+}
+
+.wisata-text h2 {
+  margin: 5px 0;
+  font-family: 'Playfair Display', serif;
+  color: #2F3E2C;
+}
+
+.wisata-text p {
+  margin: 0;
+  color: #444;
+}
+
+@media (min-width: 769px) {
+  .menu {
+    display: flex !important;
+    position: static;
+  }
+}
+
+/* RESPONSIVE HP */
+@media (max-width: 768px) {
+
+  .hamburger {
+    display: block;
+  }
+
+  .menu {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background: #6F7F5F;
+    position: absolute;
+    top: 60px;
+    left: 0;
+  }
+
+  .menu a {
+    text-align: center;
+    padding: 12px;
+    border-top: 1px solid rgba(255,255,255,0.2);
+  }
+
+  .menu.show {
+    display: flex;
+  }
+
+  .wisata-box img {
+    height: 200px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+  <div class="hamburger" onclick="toggleMenu()">☰</div>
+
+  <div class="menu" id="menu">
+    <a href="index.html">Home</a>
+    <a href="wisata.html" class="active">Wisata</a>
+    <a href="aktivitas.html">Aktivitas</a>
+    <a href="budaya.html">Budaya</a>
+    <a href="kuliner.html">Kuliner</a>
+    <a href="akomodasi.html">Akomodasi</a>
+    <a href="transportasi.html">Transportasi</a>
+    <a href="peta.html">Peta</a>
+    <a href="tiket.html">Tiket</a>
+    <a href="tentang.html">Tentang</a>
+    <a href="galeri.html">Galeri</a>
+  </div>
+</div>
+
+<div class="section">
+
+  <div class="wisata-box">
+    <img src="https://image2url.com/r2/default/images/1775295307219-6bbc0187-cfda-414b-8df8-f01c39b35aa3.jpg">
+    <div class="wisata-text">
+      <h2>Pantai Tanah Merah</h2>
+      <p>Pantai dengan pasir kecoklatan yang unik dan pemandangan laut yang tenang, cocok untuk bersantai.</p>
+    </div>
+  </div>
+
+  <div class="wisata-box">
+    <img src="https://image2url.com/r2/default/images/1775295264199-4ed67191-c0bb-4478-8697-2b89c7258240.jpg">
+    <div class="wisata-text">
+      <h2>Pulau Kumala</h2>
+      <p>Pulau wisata di tengah Sungai Mahakam dengan wahana rekreasi dan suasana hijau yang asri.</p>
+    </div>
+  </div>
+
+</div>
+
+<script>
+function toggleMenu() {
+  document.getElementById("menu").classList.toggle("show");
+}
+</script>
+
+</body>
+</html>
